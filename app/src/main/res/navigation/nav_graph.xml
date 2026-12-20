@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="br.com.businessautochat.ui.dashboard.DashboardFragment"
+        android:label="@string/dashboard_title" />
+
+    <fragment
+        android:id="@+id/clientsFragment"
+        android:name="br.com.businessautochat.ui.clients.ClientsFragment"
+        android:label="@string/clients_title">
+        <action
+            android:id="@+id/action_clients_to_detail"
+            app:destination="@id/clientDetailFragment" />
+        <action
+            android:id="@+id/action_clients_to_form"
+            app:destination="@id/clientFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/clientDetailFragment"
+        android:name="br.com.businessautochat.ui.clients.ClientDetailFragment"
+        android:label="Detalhe do Cliente">
+        <argument
+            android:name="clientId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_detail_to_form"
+            app:destination="@id/clientFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/clientFormFragment"
+        android:name="br.com.businessautochat.ui.clients.ClientFormFragment"
+        android:label="@string/add_client">
+        <argument
+            android:name="clientId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="br.com.businessautochat.ui.catalog.CatalogFragment"
+        android:label="@string/catalog_title" />
+
+    <fragment
+        android:id="@+id/opportunitiesFragment"
+        android:name="br.com.businessautochat.ui.products.ProductsFragment"
+        android:label="@string/opportunities_title" />
+
+    <fragment
+        android:id="@+id/repliesFragment"
+        android:name="br.com.businessautochat.ui.replies.RepliesFragment"
+        android:label="@string/replies_title" />
+
+    <fragment
+        android:id="@+id/financeFragment"
+        android:name="br.com.businessautochat.ui.finance.FinanceFragment"
+        android:label="Controle Financeiro" />
+
+</navigation>

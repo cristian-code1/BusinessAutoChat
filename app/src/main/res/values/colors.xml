@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#805D00</color>
+    <color name="primary_dark">#3D2C00</color>
+    <color name="primary_light">#F2C14E</color>
+    <color name="secondary">#D4AF37</color>
+    <color name="background_light">#F5F6F8</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="text_primary">#17212B</color>
+    <color name="text_secondary">#65717D</color>
+    <color name="error">#DC3545</color>
+    <color name="card_stroke">#E2E5E9</color>
+    <color name="ic_launcher_background">#000000</color>
+</resources>

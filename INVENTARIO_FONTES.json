@@ -1,0 +1,93 @@
+{
+  "project": "BusinessAutoChat — Soberano Capital",
+  "consolidation": "safe-preservation-v1",
+  "base": "BusinessAutoChat-recuperado.zip",
+  "dashboard_source": "BusinessAutoChat-Novo.zip",
+  "compose_reference_source": "BusinessAutoChat-Novo.zip",
+  "sources": [
+    {
+      "arquivo": "BusinessAutoChat-Corrigido.zip",
+      "bytes": 11102,
+      "sha256": "d591754e1a1c4219ec840930cf1a811d1a8be291c1edc54bb7b650e22b65df98",
+      "zip_integro": true,
+      "entradas": 21
+    },
+    {
+      "arquivo": "BusinessAutoChat-Novo.zip",
+      "bytes": 10461,
+      "sha256": "400299246971065155b757032c3860c7da571b99acd6f86d9f1dfa23caf12aff",
+      "zip_integro": true,
+      "entradas": 21
+    },
+    {
+      "arquivo": "BusinessAutoChat-atualizado(1).zip",
+      "bytes": 69257,
+      "sha256": "7b8fa5df99686cb0d00b303106448395ece2941be5075469110319a1377ebf90",
+      "zip_integro": true,
+      "entradas": 48
+    },
+    {
+      "arquivo": "BusinessAutoChat-atualizado(2).zip",
+      "bytes": 69257,
+      "sha256": "7b8fa5df99686cb0d00b303106448395ece2941be5075469110319a1377ebf90",
+      "zip_integro": true,
+      "entradas": 48
+    },
+    {
+      "arquivo": "BusinessAutoChat-atualizado.zip",
+      "bytes": 69257,
+      "sha256": "7b8fa5df99686cb0d00b303106448395ece2941be5075469110319a1377ebf90",
+      "zip_integro": true,
+      "entradas": 48
+    },
+    {
+      "arquivo": "BusinessAutoChat-com-backend-inicial(1).zip",
+      "bytes": 88626,
+      "sha256": "080340fee6a03e83ccf1d1deccbcea62b16b807d432732b4c51554276b788df2",
+      "zip_integro": false,
+      "entradas": null
+    },
+    {
+      "arquivo": "BusinessAutoChat-com-backend-inicial.zip",
+      "bytes": 57789,
+      "sha256": "ff0c7ec519c4114eab435b5917ac6fb892a7274d7ee20b8c910c2756de48f128",
+      "zip_integro": true,
+      "entradas": 95
+    },
+    {
+      "arquivo": "BusinessAutoChat-main.zip",
+      "bytes": 148012,
+      "sha256": "d129368db5f24b94c00c1fc8f2932a49ede22f09a0897b9d38ba9e019e475bc9",
+      "zip_integro": true,
+      "entradas": 99
+    },
+    {
+      "arquivo": "BusinessAutoChat-recuperado.zip",
+      "bytes": 47432,
+      "sha256": "e3925cf4ea9d4e99cee8ef2fc44b810d6edf7cb6fc191baa1d3ab115dfe23f33",
+      "zip_integro": true,
+      "entradas": 63
+    },
+    {
+      "arquivo": "BusinessAutoChat-respostas-rapidas.zip",
+      "bytes": 37091,
+      "sha256": "df3d520e928d8ec67f8a575d222cb55c93990b9a816f11f5942038f512b5dda8",
+      "zip_integro": true,
+      "entradas": 46
+    },
+    {
+      "arquivo": "BusinessAutoChat_v0.3_Etapa4(1)(1).zip",
+      "bytes": 44512,
+      "sha256": "6653c8f3f8b933fe3afb0f0977746b971faea63dcd918bcbf30957c07b8346c9",
+      "zip_integro": true,
+      "entradas": 80
+    },
+    {
+      "arquivo": "BusinessAutoChat_v0.3_Etapa4(1).zip",
+      "bytes": 44512,
+      "sha256": "6653c8f3f8b933fe3afb0f0977746b971faea63dcd918bcbf30957c07b8346c9",
+      "zip_integro": true,
+      "entradas": 80
+    }
+  ]
+}

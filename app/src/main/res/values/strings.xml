@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Business Auto Chat</string>
+    <string name="nav_dashboard">Início</string>
+    <string name="nav_clients">Clientes</string>
+    <string name="nav_catalog">Catálogo</string>
+    <string name="nav_opportunities">Oportunidades</string>
+    <string name="nav_replies">Respostas</string>
+    <string name="nav_settings">Configurações</string>
+
+    <string name="dashboard_title">Painel Comercial</string>
+    <string name="clients_title">Clientes</string>
+    <string name="catalog_title">Catálogo</string>
+    <string name="opportunities_title">Oportunidades</string>
+    <string name="replies_title">Respostas Rápidas</string>
+
+    <string name="add_client">Novo Cliente</string>
+    <string name="edit_client">Editar Cliente</string>
+    <string name="delete_client">Excluir Cliente</string>
+    <string name="search_hint">Buscar por nome, telefone ou tag…</string>
+    <string name="open_whatsapp">Abrir no WhatsApp</string>
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Excluir</string>
+    <string name="confirm_delete">Confirmar exclusão?</string>
+
+    <string name="name">Nome</string>
+    <string name="phone">Telefone (com DDI)</string>
+    <string name="email">E-mail</string>
+    <string name="address">Endereço</string>
+    <string name="tags">Etiquetas (separadas por vírgula)</string>
+    <string name="notes">Observações</string>
+    <string name="segment">Segmento</string>
+
+    <string name="total_clients">Total de clientes</string>
+    <string name="messages_sent">Mensagens enviadas</string>
+    <string name="pending">Atendimentos pendentes</string>
+    <string name="sales">Vendas realizadas</string>
+    <string name="scheduled">Mensagens agendadas</string>
+
+    <string name="empty_clients">Nenhum cliente cadastrado.</string>
+    <string name="empty_products">Nenhum produto cadastrado.</string>
+    <string name="empty_replies">Nenhuma resposta cadastrada.</string>
+</resources>
